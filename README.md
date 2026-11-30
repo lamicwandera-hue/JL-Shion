@@ -167,3 +167,50 @@ Please follow me here 👇
 [TikTok Link]
 [Instagram Link]
 And share to 2 friends? It will really help me start. Thank you 🙏✋
+
+<!-- YOUR REAL STOCK - PHOTOS FROM YOU -->
+
+<div class="card">
+<img src="jacket1.jpg">
+<div class="code">CODE: JL-025</div>
+<b>Jacket - Maroon / Grey</b><br>
+<span class="price">KSh 450</span><br>
+Size: M / L
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-025%20Jacket%20Maroon%20450">Order</a>
+</div>
+
+<div class="card">
+<img src="jacket2.jpg">
+<div class="code">CODE: JL-026</div>
+<b>Jacket - Blue / Black</b><br>
+<span class="price">KSh 450</span><br>
+Size: M / L
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-026%20Jacket%20Blue%20450">Order</a>
+</div>
+
+<div class="card">
+<img src="hoodie1.jpg">
+<div class="code">CODE: JL-027</div>
+<b>Hoodie - Light Green</b><br>
+<span class="price">KSh 350</span><br>
+Size: M / L
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-027%20Hoodie%20Green%20350">Order</a>
+</div>
+
+<div class="card">
+<img src="sweatpant1.jpg">
+<div class="code">CODE: JL-028</div>
+<b>Sweatpant - Black</b><br>
+<span class="price">KSh 200</span><br>
+Size: M / L
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-028%20Sweatpant%20Black%20200">Order</a>
+</div>
+
+<div class="card">
+<img src="jacket3.jpg">
+<div class="code">CODE: JL-029</div>
+<b>Jacket - White Marble</b><br>
+<span class="price">KSh 450</span><br>
+Size: M / L
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-029%20Jacket%20White%20450">Order</a>
+</div>
