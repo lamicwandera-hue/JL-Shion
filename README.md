@@ -58,4 +58,4 @@ h1{color:#ff2e63;margin-bottom:5px}
 <div class="code">CODE: JL-029</div>
 <b>Jacket - White Marble</b>
 <span class="price">KSh 450</span>
-<a class="btn" href="https://wa.me/254700000000?text
+<a class="btn" href="https://wa.me/254700000000?text-
