@@ -34,3 +34,30 @@ h1{color:#ff2e63}
 </div>
 </body>
 </html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>JL-Shion Fashion - Chuka</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:Arial;background:#fff5f8;margin:0;padding:15px;text-align:center}
+h1{color:#ff2e63;margin:5px}
+p{color:#555}
+.shop{display:flex;flex-wrap:wrap;justify-content:center;gap:15px}
+.card{background:white;border:1px solid #eee;border-radius:15px;width:170px;padding:10px;box-shadow:0 2px 8px #ddd}
+.card img{width:100%;height:210px;object-fit:cover;border-radius:10px;background:white}
+.code{background:#111;color:#fff;padding:4px;border-radius:5px;font-size:12px;margin:6px 0}
+.price{color:#ff2e63;font-weight:bold;font-size:18px;display:block;margin:4px 0}
+.btn{background:#25D366;color:white;padding:9px;display:block;border-radius:8px;text-decoration:none;margin-top:8px;font-weight:bold}
+</style>
+</head>
+<body>
+
+<h1>✨ JL-Shion Fashion ✨</h1>
+<p>Chuka | Delivery in Chuka Town FREE | Send CODE on WhatsApp</p>
+
+<div class="shop">
+
+<div class="card"><img src="jl025.jpg"><div class="code">JL-025</div><b>Jacket Blue / Black</b><span class="price">KSh 450</span><a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-025">Order on WhatsApp</a></div>
+
+<div class="card"><img src="jl026.jpg"><div class="code">JL-026</div><b>Jacket Maroon / Grey</b><span class="price">KSh 450</span><a class="btn" href="https://wa.me/254700000000?text=Hi
