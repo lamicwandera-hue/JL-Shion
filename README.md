@@ -1,4 +1,76 @@
-<!DOCTYPE html>
+<!-- NEW DROP - FROM 350 TO 650 - ADD THESE -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400">
+<div class="code">CODE: JL-011</div>
+<b>Men's Cargo Trousers</b><br>
+<span class="price">KSh 650</span><br>
+Sizes: 30, 32, 34, 36
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-011%20Cargo%20Trousers%20650">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400">
+<div class="code">CODE: JL-012</div>
+<b>Denim Shorts - Men</b><br>
+<span class="price">KSh 450</span><br>
+Sizes: 30, 32, 34
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-012%20Denim%20Shorts%20450">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400">
+<div class="code">CODE: JL-013</div>
+<b>Used Men Dress Pants</b><br>
+<span class="price">KSh 550</span><br>
+Sizes: 30, 32, 34
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-013%20Dress%20Pants%20550">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=400">
+<div class="code">CODE: JL-014</div>
+<b>Sweatpants / Joggers</b><br>
+<span class="price">KSh 600</span><br>
+Sizes: M, L, XL
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-014%20Joggers%20600">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=400">
+<div class="code">CODE: JL-015</div>
+<b>Wide Trousers - Ladies</b><br>
+<span class="price">KSh 550</span><br>
+Sizes: S, M, L
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-015%20Wide%20Trousers%20550">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400">
+<div class="code">CODE: JL-016</div>
+<b>Balaclava - Black Plain</b><br>
+<span class="price">KSh 350</span><br>
+For Cold / Boda / Morning
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-016%20Balaclava%20Black%20350">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1576871337622-98d48d1cf531?w=400">
+<div class="code">CODE: JL-017</div>
+<b>Balaclava - Camo</b><br>
+<span class="price">KSh 400</span><br>
+For Cold / Boda / Morning
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-017%20Balaclava%20Camo%20400">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=400">
+<div class="code">CODE: JL-018</div>
+<b>Balaclava - Colours Pack</b><br>
+<span class="price">KSh 450</span><br>
+Black / Grey / Blue / Green
+<a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-018%20Balaclava%20Pack%20450">Order on WhatsApp</a>
+</div><!DOCTYPE html>
 <html>
 <head>
 <title>JL-Shion Fashion - Chuka | 200 - 999 Only</title>
