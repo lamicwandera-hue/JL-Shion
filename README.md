@@ -166,4 +166,4 @@ It's a daily motivation page - to encourage, be wise and nice, and make sure you
 Please follow me here 👇
 [TikTok Link]
 [Instagram Link]
-And share to 2 friends? It will really help me start. Thank you 🙏
+And share to 2 friends? It will really help me start. Thank you 🙏✋
