@@ -1,4 +1,5 @@
 <!-- NEW DROP - FROM 350 TO 650 - ADD THESE -->
+</div>
 
 <div class="card">
 <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400">
@@ -213,4 +214,4 @@ Size: M / L
 <span class="price">KSh 450</span><br>
 Size: M / L
 <a class="btn" href="https://wa.me/254700000000?text=Hi%20JL-Shion%20I%20want%20JL-029%20Jacket%20White%20450">Order</a>
-</div>
+https://images.unsplash.com/photo-1594633312681-425c7b97ccd1
